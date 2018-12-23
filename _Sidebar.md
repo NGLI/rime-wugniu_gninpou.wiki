@@ -1,3 +1,4 @@
+- [Home](https://github.com/shinzoqchiuq/rime-wugniu_gninpou/wiki)
 - [音系及拼音方案](https://github.com/shinzoqchiuq/rime-wugniu_gninpou/wiki/音系及拼音方案)
     - [寧波城區](https://github.com/shinzoqchiuq/rime-wugniu_gninpou/wiki/音系及拼音方案#寧波城區)
     - [鄞縣鍾公廟（鄞縣中區）](https://github.com/shinzoqchiuq/rime-wugniu_gninpou/wiki/音系及拼音方案#鄞縣鍾公廟（鄞縣中區）)
