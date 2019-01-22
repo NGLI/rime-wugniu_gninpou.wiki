@@ -1,7 +1,5 @@
 ### [Home](https://github.com/shinzoqchiuq/rime-wugniu_gninpou/wiki)
 
-### 输入法说明
-
 - [音系及拼音方案](https://github.com/shinzoqchiuq/rime-wugniu_gninpou/wiki/音系及拼音方案)
 
     - [宁波城区](https://github.com/shinzoqchiuq/rime-wugniu_gninpou/wiki/音系及拼音方案#宁波城区)
