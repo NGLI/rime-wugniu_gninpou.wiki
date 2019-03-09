@@ -7,8 +7,8 @@
 
 - [安装](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装)
     - [Windows](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#windows)
-    - [Linux](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#Linux)
-    - [Android](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#Android)
+    - [Linux、mscOS](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#linuxmacos)
+    - [Android](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#android)
 
 - [使用](https://github.com/NGLI/rime-wugniu_gninpou/wiki/使用)
 
