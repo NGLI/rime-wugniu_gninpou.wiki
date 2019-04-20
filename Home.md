@@ -2,7 +2,9 @@
 
 提供宁波城区及鄞县钟公庙（鄞县中区，今鄞州区钟公庙街道）两种口音的输入法。
 
+支持Windows、Linux、macOS、Android和iOS。
 
+支持普通话反查和笔画反查两种反查方式。
 
 ## 文档
 
@@ -14,7 +16,7 @@
 [安装](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装)
 
 - [Windows](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#windows)
-- [Linux、mscOS](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#linuxmacos)
+- [Linux、macOS](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#linuxmacos)
 - [Android](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#android)
 
 [使用](https://github.com/NGLI/rime-wugniu_gninpou/wiki/使用)
