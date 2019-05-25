@@ -18,6 +18,7 @@
 - [Windows](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#windows)
 - [Linux、macOS](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#linuxmacos)
 - [Android](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#android)
+- [iOS](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#ios)
 
 [使用](https://github.com/NGLI/rime-wugniu_gninpou/wiki/使用)
 
