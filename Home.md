@@ -1,4 +1,4 @@
-基于[Rime中州韵输入法引擎](https://rime.im/)的[宁波话吴语拼音输入法](https://github.com/NGLI/rime-wugniu_gninpou)。
+基于 [Rime中州韵输入法引擎](https://rime.im/) 的 [宁波话吴语拼音输入法](https://github.com/NGLI/rime-wugniu_gninpou)。
 
 提供宁波城区及鄞县钟公庙（鄞县中区，今鄞州区钟公庙街道）两种口音的输入法。
 
