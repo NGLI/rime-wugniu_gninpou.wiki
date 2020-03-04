@@ -2,8 +2,8 @@
 
 - [音系及拼音方案](https://github.com/NGLI/rime-wugniu_gninpou/wiki/音系及拼音方案)
 
-    - [宁波城区](https://github.com/NGLI/rime-wugniu_gninpou/wiki/音系及拼音方案#宁波城区)
-    - [鄞县钟公庙（鄞县中区）](https://github.com/NGLI/rime-wugniu_gninpou/wiki/音系及拼音方案#鄞县钟公庙（鄞县中区）)
+    - [宁波（老三区）](https://github.com/NGLI/rime-wugniu_gninpou/wiki/音系及拼音方案#宁波（老三区）)
+    - [鄞州（钟公庙、首南附近）](https://github.com/NGLI/rime-wugniu_gninpou/wiki/音系及拼音方案#鄞州（钟公庙、首南附近）)
 
 - [安装](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装)
     - [Windows](https://github.com/NGLI/rime-wugniu_gninpou/wiki/安装#windows)
