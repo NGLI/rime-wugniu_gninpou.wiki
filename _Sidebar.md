@@ -17,3 +17,4 @@
     - [模糊音](https://github.com/NGLI/rime-wugniu_gninpou/wiki/使用#模糊音)
     - [输入提示](https://github.com/NGLI/rime-wugniu_gninpou/wiki/使用#输入提示)
     - [反查](https://github.com/NGLI/rime-wugniu_gninpou/wiki/使用#反查)
+    - [自定义短语](https://github.com/NGLI/rime-wugniu_gninpou/wiki/使用#自定义短语)
